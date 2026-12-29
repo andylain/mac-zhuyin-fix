@@ -6,6 +6,8 @@ Fix wrong words learned by the built-in Zhuyin (Bopomofo) input method on macOS.
 
 > **測試版，非官方工具**，和 Apple 無關。它會直接修改注音的學習詞庫，目前只在一台 Mac（macOS 27.3）上試過，不保證有效。每次修改前都會自動備份。
 
+圖文教學：[Mac 注音一直選錯字？把它學壞的詞改回來](https://blog.andylain.com/2026/12/mac-zhuyin-fix.html)
+
 ## 為什麼會這樣
 
 內建注音會記住你送出的詞。選錯字沒注意就送出，它會以為那是你要的，下次更容易跳出來。
